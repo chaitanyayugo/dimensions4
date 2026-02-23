@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DIMENSIONS | Bespoke Architecture & Interior Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Inter', sans-serif; background-color: #fff; color: #0b0f17; }
+        .tracking-premium { letter-spacing: 0.3em; }
+        .glass { background: rgba(255, 255, 255, 0.8); backdrop-filter: blur(12px); }
+        
+        /* Attractive Effects & Lighting */
+        .hover-lift { transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1); }
+        .hover-lift:hover { transform: translateY(-8px); box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        
+        .img-light { position: relative; overflow: hidden; }
+        .img-light::after {
+            content: ""; position: absolute; top: 0; left: -75%; width: 50%; height: 100%;
+            background: linear-gradient(to right, transparent, rgba(255,255,255,0.2), transparent);
+            transform: skewX(-25deg); transition: 0.75s;
+        }
+        .img-light:hover::after { left: 125%; }
+
+        .reveal-img { transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1), filter 0.8s ease; filter: grayscale(40%); }
+        .group:hover .reveal-img { transform: scale(1.08); filter: grayscale(0%); }
+
+        .text-glow { text-shadow: 0 0 20px rgba(255,255,255,0.3); }
+    </style>
+</head>
+<body class="antialiased selection:bg-black selection:text-white">
+
+    <!-- 1. PREMIUM NAVIGATION -->
+    <nav class="fixed w-full z-[100] glass border-b border-gray-100 h-20 flex items-center justify-between px-8 md:px-16">
+        <div class="text-xl font-bold tracking-premium uppercase">Dimensions</div>
+        <div class="hidden lg:flex gap-10 text-[10px] font-bold uppercase tracking-[0.25em] text-gray-400">
+            <a href="#hero" class="hover:text-black transition">Home</a>
+            <a href="#bespoke" class="hover:text-black transition">Bespoke</a>
+            <a href="#curated" class="hover:text-black transition">Collection</a>
+            <a href="#partners" class="hover:text-black transition">Partners</a>
+        </div>
+        <button class="bg-black text-white px-6 py-2 text-[10px] font-bold uppercase tracking-widest hover:bg-gray-800 transition shadow-xl">Inquire</button>
+    </nav>
+
+    <!-- 2. HERO SECTION -->
+    <header id="hero" class="relative h-screen flex items-center justify-center text-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&q=80&w=2000" class="w-full h-full object-cover" alt="Hero">
+            <div class="absolute inset-0 bg-black/40"></div>
+        </div>
+        <div class="relative z-10 text-white px-6">
+            <h1 class="text-6xl md:text-9xl font-bold tracking-premium uppercase mb-6 text-glow">Dimensions</h1>
+            <h2 class="text-lg md:text-2xl font-light tracking-[0.4em] uppercase opacity-90">Where Vision Takes Shape</h2>
+            <div class="mt-12 w-px h-24 bg-gradient-to-b from-white to-transparent mx-auto animate-bounce"></div>
+        </div>
+    </header>
+
+    <!-- 3. PHILOSOPHY & CARDS -->
+    <section class="py-32 px-8 max-w-7xl mx-auto">
+        <div class="text-center mb-24">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4 tracking-tight uppercase">Our Philosophy</h2>
+            <p class="text-gray-400 text-xs uppercase tracking-[0.4em]">Three pillars of excellence, unified by one design DNA</p>
+        </div>
+        <div class="grid lg:grid-cols-3 gap-16">
+            <!-- Card -->
+            <div class="group cursor-pointer hover-lift">
+                <div class="img-light aspect-[4/5] bg-gray-100 mb-8 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1581450134468-ce509d2d0c0e?auto=format&fit=crop&q=80&w=800" class="reveal-img w-full h-full object-cover">
+                </div>
+                <p class="text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-3">Bespoke Design</p>
+                <h3 class="text-xl font-bold uppercase mb-4 tracking-tighter">Tailored Creations</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">From concept to completion, we craft furniture that's uniquely yours. Every dimension tailored to your vision.</p>
+                <div class="text-[10px] font-bold uppercase tracking-widest border-b border-black inline-block pb-1 group-hover:pr-4 transition-all">Explore →</div>
+            </div>
+            <!-- Repeat for card 2 & 3 -->
+            <div class="group cursor-pointer hover-lift">
+                <div class="img-light aspect-[4/5] bg-gray-100 mb-8 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&fit=crop&q=80&w=800" class="reveal-img w-full h-full object-cover">
+                </div>
+                <p class="text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-3">Curated & Ready</p>
+                <h3 class="text-xl font-bold uppercase mb-4 tracking-tighter">Ready Collections</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">Discover our handpicked selection of designer pieces. Ready to elevate your space with uncompromising detail.</p>
+                <div class="text-[10px] font-bold uppercase tracking-widest border-b border-black inline-block pb-1 group-hover:pr-4 transition-all">Explore →</div>
+            </div>
+            <div class="group cursor-pointer hover-lift">
+                <div class="img-light aspect-[4/5] bg-gray-100 mb-8 overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1594026112284-02bb6f3352fe?auto=format&fit=crop&q=80&w=800" class="reveal-img w-full h-full object-cover">
+                </div>
+                <p class="text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-3">Global Partnerships</p>
+                <h3 class="text-xl font-bold uppercase mb-4 tracking-tighter">Curated Brands</h3>
+                <p class="text-gray-500 text-sm leading-relaxed mb-6">We collaborate with select international brands that share our commitment to design excellence and quality.</p>
+                <div class="text-[10px] font-bold uppercase tracking-widest border-b border-black inline-block pb-1 group-hover:pr-4 transition-all">Explore →</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. RECENT PROJECTS & DARK QUOTE -->
+    <section class="py-32 bg-slate-50 px-8">
+        <div class="max-w-7xl mx-auto grid lg:grid-cols-2 gap-24 items-center mb-32">
+            <div>
+                <p class="text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-4 font-bold">Recent Projects</p>
+                <h2 class="text-5xl font-bold mb-8 tracking-tighter uppercase">Transforming Visions into Reality</h2>
+                <p class="text-gray-500 text-sm leading-loose mb-10 max-w-md">Our work spans residential masterpieces to commercial landmarks. We turn aspirations into physical excellence.</p>
+                <a href="#" class="text-[10px] font-bold uppercase tracking-widest border-b border-black pb-1 hover:pr-4 transition-all">View Process →</a>
+            </div>
+            <div class="flex gap-6">
+                <img src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&q=80&w=800" class="w-1/2 aspect-[4/5] object-cover shadow-2xl hover-lift">
+                <img src="https://images.unsplash.com/photo-1595515106969-1ce29566ff1c?auto=format&fit=crop&q=80&w=800" class="w-1/2 aspect-[3/4] object-cover shadow-2xl mt-12 hover-lift">
+            </div>
+        </div>
+        <div class="bg-[#0b0f17] text-white p-24 text-center rounded-sm shadow-2xl">
+            <h2 class="text-3xl md:text-5xl font-extralight leading-relaxed tracking-tight max-w-4xl mx-auto italic">
+                "Every piece — whether bespoke, ready-made, or curated — embodies our commitment to design excellence."
+            </h2>
+        </div>
+    </section>
+
+    <!-- 5. BESPOKE PROCESS (STEPS 1-5) -->
+    <section id="bespoke" class="relative h-[70vh] flex items-center justify-center text-center text-white mb-24">
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&q=80&w=2000" class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-black/60"></div>
+        </div>
+        <div class="relative z-10 px-6">
+            <p class="text-[10px] uppercase tracking-[0.5em] mb-4 font-bold">Bespoke Creations</p>
+            <h2 class="text-6xl md:text-8xl font-bold mb-4 tracking-tight uppercase">Tailor-Made</h2>
+            <p class="text-sm font-light uppercase tracking-widest opacity-70">From size to finish — we make it yours</p>
+        </div>
+    </section>
+
+    <!-- ZIG ZAG PROCESS -->
+    <section class="py-24 px-8 max-w-7xl mx-auto space-y-40">
+        <!-- Step 1-5 Logic -->
+        <div class="grid lg:grid-cols-2 gap-24 items-center">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&q=80&w=1000" class="shadow-2xl hover-lift">
+            <div>
+                <div class="text-4xl font-bold mb-6 text-slate-200">01</div>
+                <h3 class="text-2xl font-bold uppercase tracking-tighter mb-4">Concept & Consultation</h3>
+                <p class="text-gray-500 leading-relaxed">We capture every nuance of your vision, understanding the space and its requirements deeply.</p>
+            </div>
+        </div>
+        <div class="grid lg:grid-cols-2 gap-24 items-center">
+            <div class="order-2 lg:order-1">
+                <div class="text-4xl font-bold mb-6 text-slate-200">02</div>
+                <h3 class="text-2xl font-bold uppercase tracking-tighter mb-4">Design & 3D Visuals</h3>
+                <p class="text-gray-500 leading-relaxed">Photorealistic 3D renderings allow you to see your piece and feel the space before we begin crafting.</p>
+            </div>
+            <img src="https://images.unsplash.com/photo-1503387762-592dea58ef21?auto=format&fit=crop&q=80&w=1000" class="shadow-2xl order-1 lg:order-2 hover-lift">
+        </div>
+        <!-- Steps 3, 4, 5 condensed here... -->
+    </section>
+
+    <!-- 6. CURATED COLLECTION & PRODUCT GRID -->
+    <section id="curated" class="bg-slate-900 py-32 text-center text-white">
+        <h2 class="text-3xl md:text-5xl font-bold tracking-premium uppercase mb-8">Ready to Take Home</h2>
+        <button class="bg-white text-black px-12 py-4 text-[10px] font-bold uppercase tracking-widest hover:bg-gray-200 transition">Schedule a Consultation</button>
+    </section>
+
+    <section class="py-24 px-8 max-w-7xl mx-auto">
+        <!-- Filters -->
+        <div class="grid grid-cols-2 lg:grid-cols-4 gap-8 mb-20 p-8 border border-gray-100 rounded-sm">
+            <div>
+                <label class="text-[9px] uppercase tracking-widest text-gray-400 font-bold block mb-2">Category</label>
+                <select class="w-full border-b py-2 text-xs bg-transparent focus:outline-none"><option>All Categories</option></select>
+            </div>
+            <div>
+                <label class="text-[9px] uppercase tracking-widest text-gray-400 font-bold block mb-2">Material</label>
+                <select class="w-full border-b py-2 text-xs bg-transparent focus:outline-none"><option>All Materials</option></select>
+            </div>
+            <div>
+                <label class="text-[9px] uppercase tracking-widest text-gray-400 font-bold block mb-2">Finish</label>
+                <select class="w-full border-b py-2 text-xs bg-transparent focus:outline-none"><option>All Finishes</option></select>
+            </div>
+            <div>
+                <label class="text-[9px] uppercase tracking-widest text-gray-400 font-bold block mb-2">Price Range</label>
+                <select class="w-full border-b py-2 text-xs bg-transparent focus:outline-none"><option>All Prices</option></select>
+            </div>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-12">
+            <!-- Product Loop -->
+            <div class="group border border-gray-50 p-6 hover-lift bg-white">
+                <div class="aspect-square bg-gray-100 mb-6 overflow-hidden"><img src="https://images.unsplash.com/photo-1577145946468-d078e0d47343?auto=format&fit=crop&q=80&w=800" class="reveal-img w-full h-full object-cover"></div>
+                <p class="text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-1">Dining</p>
+                <h4 class="text-lg font-bold uppercase mb-2">Oslo Dining Table</h4>
+                <p class="text-gray-400 text-xs mb-8">Wood • Natural Oak</p>
+                <div class="flex justify-between items-center"><span class="font-bold tracking-tighter">$3,200</span><button class="bg-black text-white px-5 py-2 text-[9px] font-bold uppercase tracking-widest">Inquire</button></div>
+            </div>
+            <!-- More products... -->
+            <div class="group border border-gray-50 p-6 hover-lift bg-white">
+                <div class="aspect-square bg-gray-100 mb-6 overflow-hidden"><img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&q=80&w=800" class="reveal-img w-full h-full object-cover"></div>
+                <p class="text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-1">Living</p>
+                <h4 class="text-lg font-bold uppercase mb-2">Metropolitan Sofa</h4>
+                <p class="text-gray-400 text-xs mb-8">Fabric • Charcoal Linen</p>
+                <div class="flex justify-between items-center"><span class="font-bold tracking-tighter">$4,800</span><button class="bg-black text-white px-5 py-2 text-[9px] font-bold uppercase tracking-widest">Inquire</button></div>
+            </div>
+            <div class="group border border-gray-50 p-6 hover-lift bg-white">
+                <div class="aspect-square bg-gray-100 mb-6 overflow-hidden"><img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?auto=format&fit=crop&q=80&w=800" class="reveal-img w-full h-full object-cover"></div>
+                <p class="text-[9px] font-bold text-gray-400 uppercase tracking-widest mb-1">Office</p>
+                <h4 class="text-lg font-bold uppercase mb-2">Apex Executive Desk</h4>
+                <p class="text-gray-400 text-xs mb-8">Wood • Walnut Veneer</p>
+                <div class="flex justify-between items-center"><span class="font-bold tracking-tighter">$2,900</span><button class="bg-black text-white px-5 py-2 text-[9px] font-bold uppercase tracking-widest">Inquire</button></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. PARTNERS & COLLABORATIONS -->
+    <section id="partners" class="py-32 bg-[#0b0f17] text-white overflow-hidden">
+        <div class="max-w-7xl mx-auto px-8">
+            <div class="text-center mb-24">
+                <p class="text-[10px] uppercase tracking-[0.5em] text-gray-500 mb-4 font-bold uppercase">Our Collaborations</p>
+                <h2 class="text-5xl font-bold tracking-premium uppercase">Design Legends</h2>
+            </div>
+            <!-- Alternating Partner Items -->
+            <div class="space-y-40">
+                <div class="grid lg:grid-cols-2 gap-24 items-center">
+                    <div class="img-light rounded-sm"><img src="https://images.unsplash.com/photo-1565538810643-b5bdb714032a?auto=format&fit=crop&q=80&w=1000" class="hover-lift shadow-2xl"></div>
+                    <div>
+                        <p class="text-[9px] uppercase tracking-widest text-gray-500 font-bold mb-3">Helsinki, Finland</p>
+                        <h3 class="text-4xl font-bold uppercase tracking-tighter mb-4">Artek</h3>
+                        <p class="text-gray-400 text-sm leading-loose mb-10">Scandinavian Modern icons since 1935. We bring Alvar Aalto's classic furniture to discerning spaces worldwide.</p>
+                        <button class="border-b border-white pb-1 text-[10px] font-bold uppercase tracking-widest hover:pr-6 transition-all">Explore Brand →</button>
+                    </div>
+                </div>
+                <div class="grid lg:grid-cols-2 gap-24 items-center">
+                    <div class="order-2 lg:order-1">
+                        <p class="text-[9px] uppercase tracking-widest text-gray-500 font-bold mb-3">Brescia, Italy</p>
+                        <h3 class="text-4xl font-bold uppercase tracking-tighter mb-4">Flos</h3>
+                        <p class="text-gray-400 text-sm leading-loose mb-10">Revolutionizing lighting design since 1962 with functional art that illuminates the world's most beautiful rooms.</p>
+                        <button class="border-b border-white pb-1 text-[10px] font-bold uppercase tracking-widest hover:pr-6 transition-all">Explore Brand →</button>
+                    </div>
+                    <div class="img-light order-1 lg:order-2 rounded-sm"><img src="https://images.unsplash.com/photo-1513506003901-1e6a229e2d15?auto=format&fit=crop&q=80&w=1000" class="hover-lift shadow-2xl"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FINAL FOOTER -->
+    <footer class="bg-white py-32 px-8 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto grid md:grid-cols-4 gap-20">
+            <div class="col-span-2 md:col-span-1">
+                <div class="text-xl font-bold tracking-premium uppercase mb-8">Dimensions</div>
+                <p class="text-gray-400 text-[10px] leading-relaxed uppercase tracking-widest">Designing, crafting, and curating exceptional furniture for discerning spaces worldwide.</p>
+            </div>
+            <div>
+                <h4 class="text-[10px] font-bold uppercase tracking-widest mb-8 text-black">Explore</h4>
+                <ul class="text-[10px] space-y-4 text-gray-400 uppercase font-bold tracking-widest">
+                    <li><a href="#" class="hover:text-black transition">Bespoke Creations</a></li>
+                    <li><a href="#" class="hover:text-black transition">Curated Collection</a></li>
+                    <li><a href="#" class="hover:text-black transition">Brand Partners</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-[10px] font-bold uppercase tracking-widest mb-8 text-black">Contact</h4>
+                <p class="text-[10px] font-bold text-gray-400 tracking-widest uppercase mb-4">hello@dimensions.design</p>
+                <p class="text-[10px] font-bold text-gray-400 tracking-widest uppercase">+1 (555) 123-4567</p>
+            </div>
+            <div>
+                <h4 class="text-[10px] font-bold uppercase tracking-widest mb-8 text-black">Legal</h4>
+                <ul class="text-[10px] space-y-4 text-gray-400 uppercase font-bold tracking-widest">
+                    <li>Privacy Policy</li>
+                    <li>Terms of Service</li>
+                </ul>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto border-t border-gray-100 mt-24 pt-12 text-center">
+            <p class="text-[9px] text-gray-400 uppercase tracking-[0.5em] font-bold">&copy; 2024 Dimensions Design Studio. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
